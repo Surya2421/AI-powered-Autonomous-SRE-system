@@ -1,0 +1,31 @@
+from api.routes import (
+    agents,
+    approvals,
+    code_intelligence,
+    dashboard,
+    diagnosis,
+    events,
+    execution,
+    health,
+    incidents,
+    policy,
+    recovery,
+    resolution,
+    verification,
+)
+
+__all__ = [
+    "agents",
+    "approvals",
+    "code_intelligence",
+    "dashboard",
+    "diagnosis",
+    "events",
+    "execution",
+    "health",
+    "incidents",
+    "policy",
+    "recovery",
+    "resolution",
+    "verification",
+]

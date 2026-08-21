@@ -1,0 +1,6 @@
+service:
+  name: order-api
+  request_timeout_seconds: 15
+  retry_attempts: 2
+logging:
+  level: INFO
